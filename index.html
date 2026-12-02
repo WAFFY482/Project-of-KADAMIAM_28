@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CUSTOMIZE: Page Title & Meta Description -->
+    <title>Jawad Mahamud Waffy | SSC 2026 GPA 5.00 Achiever & Student at RCPSC</title>
+    <meta name="description" content="Personal portfolio of Jawad Mahamud Waffy, a nineteen-year-old student at Rajshahi Cantonment Public School and College, GPA 5.00 achiever in the 2026 SSC exams, outdoor athletics enthusiast, and anime fan.">
+
+    <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Crisp Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['Space Grotesk', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: '#070B12',
+                        midnightTeal: '#0E1522',
+                        slateCard: '#121b2c',
+                        tealGlow: '#2dd4bf',
+                        tealDeep: '#14b8a6',
+                        skyGlow: '#38bdf8',
+                        amberGold: '#f59e0b',
+                        violetAccent: '#818cf8',
+                    },
+                    animation: {
+                        'blob': 'blob 12s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out 2.5s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(32px, -42px) scale(1.08)' },
+                            '66%': { transform: 'translate(-22px, 24px) scale(0.93)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* CSS Custom Properties for Dark Glassmorphic Theme */
+        :root {
+            --bg-obsidian: #070b12;
+            --bg-midnight-teal: #0e1522;
+            --accent-teal: #2dd4bf;
+            --accent-sky: #38bdf8;
+            --accent-amber: #fbbf24;
+            --accent-indigo: #818cf8;
+            --glass-border: rgba(255, 255, 255, 0.09);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #070B12;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #162636;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2dd4bf;
+        }
+
+        /* Glassmorphism Utility Classes */
+        .glass-nav {
+            background: rgba(7, 11, 18, 0.84);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(16, 27, 39, 0.82) 0%, rgba(12, 20, 29, 0.68) 100%);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 34px 0 rgba(0, 0, 0, 0.42);
+        }
+
+        .glass-card-hover {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .glass-card-hover:hover {
+            transform: translateY(-6px);
+            border-color: rgba(45, 212, 191, 0.45);
+            box-shadow: 0 18px 42px -10px rgba(45, 212, 191, 0.2), 0 0 24px rgba(251, 191, 36, 0.12);
+        }
+
+        /* Teal - Sky Blue - Amber Gold Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #2dd4bf 0%, #38bdf8 50%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Glowing Animated Portrait Border Ring */
+        .portrait-ring {
+            background: conic-gradient(from 0deg, #14b8a6, #38bdf8, #f59e0b, #818cf8, #14b8a6);
+            animation: spinRing 10s linear infinite;
+        }
+
+        @keyframes spinRing {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Typing Cursor Blink */
+        .typing-cursor::after {
+            content: '|';
+            color: #fbbf24;
+            animation: blink 0.85s infinite;
+            margin-left: 3px;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Subtle Grid Background Pattern */
+        .bg-grid-pattern {
+            background-size: 46px 46px;
+            background-image: 
+                linear-gradient(to right, rgba(45, 212, 191, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+        }
+
+        /* Scroll Reveal Animation States */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-slate-200 font-sans antialiased selection:bg-teal-400/30 selection:text-teal-200 overflow-x-hidden relative">
+
+    <!-- Ambient Background Glow Orbs (Inspired by Teal Shirt, Sky Blue Backdrop & Amber Gold) -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-8%] w-[26rem] h-[26rem] bg-teal-500/15 rounded-full blur-[125px] animate-blob"></div>
+        <div class="absolute top-[22%] right-[-8%] w-[28rem] h-[28rem] bg-sky-500/15 rounded-full blur-[130px] animate-blob" style="animation-delay: 2.5s;"></div>
+        <div class="absolute bottom-[-8%] left-[24%] w-[30rem] h-[30rem] bg-amber-400/10 rounded-full blur-[135px] animate-blob" style="animation-delay: 5s;"></div>
+        <div class="absolute top-[60%] right-[18%] w-80 h-80 bg-indigo-500/10 rounded-full blur-[120px] animate-blob" style="animation-delay: 7s;"></div>
+        <div class="absolute inset-0 bg-grid-pattern opacity-85"></div>
+                <!-- Brand Logo with Profile Thumbnail -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 rounded-xl p-0.5 bg-gradient-to-tr from-teal-400 via-sky-400 to-amber-400 shadow-lg shadow-teal-500/25 group-hover:scale-105 transition-transform overflow-hidden">
+                        <img 
+                            id="navbar-profile-img"
+                            src="WhatsApp Image 2026-12-02 at 9.31.16 PM_3.jpeg" 
+                            alt="Jawad Mahamud Waffy" 
+                            class="w-full h-full object-cover object-top rounded-[10px]"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+                        >
+                        <div class="hidden w-full h-full rounded-[10px] bg-obsidian items-center justify-center text-teal-300 font-display font-extrabold text-xs">
+                            JMW
+                        </div>
+                    </div>
+                    <span class="font-display font-bold text-xl tracking-tight text-white">
+                        Jawad<span class="text-teal-400">.Waffy</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2" aria-label="Primary Navigation">
+                    <a href="#home" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">Home</a>
+                    <a href="#about" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">About</a>
+                    <a href="#strengths" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">Strengths</a>
+                    <a href="#passions" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">Highlights</a>
+                    <a href="#journey" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">Journey</a>
+                    <a href="#contact" class="nav-link px-4 py-2 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-white/5 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-obsidian bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 hover:brightness-110 shadow-lg shadow-teal-500/20 transition-all duration-300 transform hover:-translate-y-0.5">
+                        Get In Touch
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="p-3 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-teal-400 transition-colors">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-midnightTeal/95 backdrop-blur-xl border-b border-white/10 px-4 pt-2 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">About</a>
+            <a href="#strengths" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">Strengths</a>
+            <a href="#passions" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">Highlights</a>
+            <a href="#journey" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">Journey</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:text-teal-400 hover:bg-white/5 transition-colors">Contact</a>
+            <div class="pt-3">
+                <a href="#contact" class="mobile-nav-link block w-full text-center px-5 py-3.5 rounded-xl text-base font-semibold text-obsidian bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 shadow-lg">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- ===================================================================== -->
+        <!-- 1. HERO SECTION WITH UPLOADED PROFILE PORTRAIT                        -->
+        <!-- ===================================================================== -->
+        <section id="home" class="min-h-screen flex items-center pt-28 pb-20 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                    
+                    <!-- Left Hero Copy -->
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                        <!-- Animated Greeting Badge -->
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card border border-amber-400/35 text-xs sm:text-sm font-mono font-semibold text-amber-300 shadow-sm">
+                            <span class="relative flex h-2.5 w-2.5">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-400"></span>
+                            </span>
+                            <i class="fa-solid fa-award text-amber-400"></i>
+                            <span>SSC 2026 • GPA 5.00 Achiever</span>
+                        </div>
+
+                        <!-- Large Gradient Display Name -->
+                        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight text-white leading-[1.1]">
+                            Jawad Mahamud <span class="text-gradient">Waffy</span>
+                        </h1>
+
+                        <!-- Animated Typing Role Line -->
+                        <div class="text-lg sm:text-xl lg:text-2xl font-medium text-slate-300 min-h-[2.5rem] flex items-center justify-center lg:justify-start">
+                            <span class="text-teal-400 font-mono mr-2.5">&gt;</span>
+                            <span id="typing-text" class="font-mono text-sky-300 typing-cursor"></span>
+                        </div>
+
+                        <!-- Full Personal Introduction Quote -->
+                        <blockquote class="glass-card rounded-2xl p-5 sm:p-6 border-l-4 border-l-teal-400 text-left max-w-2xl mx-auto lg:mx-0">
+                            <p class="text-base sm:text-lg text-slate-200 leading-relaxed italic">
+                                "Allow me to introduce myself: I am Jawad Mahamud Waffy, a nineteen-year-old student at Rajshahi Cantonment Public School and College and a GPA 5.00 achiever in the 2026 SSC exams. Warm, friendly, and adaptable by nature, I balance my academic focus with a passion for outdoor athletics and a love for watching anime."
+                            </p>
+                        </blockquote>
+
+                        <!-- Dual CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                            <a href="#passions" class="w-full sm:w-auto px-8 py-4 rounded-2xl font-semibold text-obsidian bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 hover:brightness-110 shadow-xl shadow-teal-500/20 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2.5">
+                                <span>Explore Highlights</span>
+                                <i class="fa-solid fa-arrow-right text-sm"></i>
+                            </a>
+                            <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-2xl font-semibold text-slate-200 glass-card hover:bg-white/10 hover:text-white border border-white/15 hover:border-teal-400/50 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2.5">
+                                <i class="fa-regular fa-paper-plane text-teal-400"></i>
+                                <span>Get in Touch</span>
+                            </a>
+                        </div>
+
+                        <!-- Location & Institution Strip -->
+                        <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm font-mono text-slate-400">
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-school text-teal-400"></i>
+                                Rajshahi Cantonment Public School and College
+                            </span>
+                            <span class="text-slate-600">•</span>
+                            <span class="flex items-center gap-1.5">
+                                <i class="fa-solid fa-location-dot text-sky-400"></i>
+                                Rajshahi, Bangladesh
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero: Sleek Glassmorphic Portrait Frame with Uploaded Image & Interactive Photo Switcher -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-72 sm:w-80 lg:w-[23rem] animate-float">
+                            <!-- Outer Blurred Glow Matching Teal Shirt & Sky Blue -->
+                            <div class="absolute -inset-4 rounded-[2.25rem] bg-gradient-to-tr from-teal-400 via-sky-400 to-amber-400 opacity-30 blur-2xl"></div>
+                            
+                            <!-- Portrait Card Frame -->
+                            <div class="relative rounded-[2rem] p-1.5 overflow-hidden shadow-2xl">
+                                <!-- Animated Conic Border Ring -->
+                                <div class="portrait-ring absolute inset-[-40%]"></div>
+                                
+                                <!-- Inner Portrait Container -->
+                                <div class="relative rounded-[1.7rem] bg-midnightTeal overflow-hidden border-2 border-obsidian aspect-[4/4.4] group">
+                                    <!-- Uploaded Profile Picture -->
+                                    <img 
+                                        id="hero-portrait-img"
+                                        src="WhatsApp Image 2026-12-02 at 9.31.16 PM_3.jpeg" 
+                                        alt="Portrait of Jawad Mahamud Waffy" 
+                                        class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                                        onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden'); document.getElementById('portrait-fallback').classList.add('flex');"
+                                    >
+
+                                    <!-- Subtle Bottom Gradient Vignette for Crisp Contrast -->
+                                    <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-obsidian/95 via-obsidian/45 to-transparent pointer-events-none"></div>
+
+                                    <!-- Graceful Monogram Fallback (Displayed only if local file is missing) -->
+                                    <div id="portrait-fallback" class="hidden w-full h-full bg-gradient-to-br from-midnightTeal via-slateCard to-obsidian flex-col items-center justify-center text-center p-6">
+                                        <div class="w-28 h-28 rounded-3xl bg-gradient-to-tr from-teal-400/20 via-sky-400/20 to-amber-400/20 border border-teal-400/35 flex items-center justify-center mb-4 shadow-inner">
+                                            <span class="font-display font-extrabold text-4xl sm:text-5xl text-gradient tracking-tight">JMW</span>
+                                        </div>
+                                        <p class="font-display font-bold text-white text-lg">Jawad Mahamud Waffy</p>
+                                        <p class="text-xs font-mono text-teal-400 mt-1">SSC '26 • GPA 5.00</p>
+                                    </div>
+
+                                    <!-- Hidden File Input & Interactive "Update Photo" Button for Instant Browser Preview -->
+                                    <input type="file" id="photo-upload-input" accept="image/*" class="hidden" aria-label="Update profile photo">
+                                    <button 
+                                        type="button" 
+                                        id="change-photo-btn"
+                                        title="Update or preview another photo locally"
+                                        class="absolute top-3.5 right-3.5 z-20 px-3 py-1.5 rounded-xl bg-obsidian/80 hover:bg-obsidian backdrop-blur-md border border-white/15 hover:border-teal-400/60 text-[11px] font-mono font-medium text-slate-200 hover:text-teal-300 flex items-center gap-1.5 shadow-lg transition-all"
+                                    >
+                                        <i class="fa-solid fa-camera text-teal-400"></i>
+                                        <span>Update Photo</span>
+                                    </button>
+
+                                    <!-- Inner Bottom Nameplate Pill -->
+                                    <div class="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-obsidian/80 backdrop-blur-md border border-white/10">
+                                        <div>
+                                            <p class="text-xs font-display font-bold text-white leading-tight">Jawad Mahamud Waffy</p>
+                                            <p class="text-[10px] font-mono text-teal-300">Warm • Friendly • Adaptable</p>
+                                        </div>
+                                        <span class="w-2.5 h-2.5 rounded-full bg-teal-400 shadow-[0_0_10px_#2dd4bf]"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 1: SSC '26 • GPA 5.00 -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-amber-400/35 shadow-xl absolute -top-4 -left-6 animate-float">
+                                <span class="w-8 h-8 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-trophy"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-amber-300 leading-none">SSC '26 • GPA 5.00</p>
+                                    <p class="text-[10px] text-slate-400 mt-0.5">Top Achievement</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 2: RCPSC • Rajshahi -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-teal-400/35 shadow-xl absolute top-1/2 -right-8 -translate-y-1/2 animate-float-delayed">
+                                <span class="w-8 h-8 rounded-xl bg-teal-400/20 text-teal-300 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-teal-300 leading-none">RCPSC • Rajshahi</p>
+                                    <p class="text-[10px] text-slate-400 mt-0.5">Cantonment College</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Glass Badge 3: 19 Years Old -->
+                            <div class="hidden sm:flex items-center gap-2.5 px-4 py-2.5 rounded-2xl glass-card border border-sky-400/35 shadow-xl absolute -bottom-4 -left-4 animate-float">
+                                <span class="w-8 h-8 rounded-xl bg-sky-400/20 text-sky-300 flex items-center justify-center text-sm">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </span>
+                                <div>
+                                    <p class="text-xs font-mono font-bold text-sky-300 leading-none">19 Years Old</p>
+                                    <p class="text-[10px] text-slate-400 mt-0.5">Active &amp; Adaptable</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 2. ABOUT & PERSONALITY BENTO GRID                                     -->
+        <!-- ===================================================================== -->
+        <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-teal-400 bg-teal-500/10 border border-teal-500/25 px-3.5 py-1.5 rounded-full">
+                        01. About &amp; Personality
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Academic Excellence Meets a <span class="text-gradient">Balanced Mindset</span>
+                    </h2>
+                </div>
+
+                <!-- Bento Grid Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal">
+                    
+                    <!-- Main Narrative Card with 4 Personal Pillars -->
+                    <div class="lg:col-span-7 glass-card rounded-3xl p-8 sm:p-10 flex flex-col justify-between space-y-6">
+                        <div class="space-y-4">
+                            <h3 class="font-display text-2xl font-bold text-white flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-teal-400 to-sky-400 flex items-center justify-center text-obsidian text-sm">
+                                    <i class="fa-solid fa-sparkles"></i>
+                                </span>
+                                Warm, Friendly &amp; Adaptable by Nature
+                            </h3>
+                            <p class="text-slate-200 leading-relaxed">
+                                Allow me to introduce myself: I am <strong class="text-white">Jawad Mahamud Waffy</strong>, a nineteen-year-old student at <strong class="text-teal-300">Rajshahi Cantonment Public School and College</strong> and a <strong class="text-amber-300">GPA 5.00 achiever in the 2026 SSC exams</strong>. Warm, friendly, and adaptable by nature, I balance my academic focus with a passion for outdoor athletics and a love for watching anime.
+                            </p>
+                        </div>
+
+                        <!-- Four Personal Pillars Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                            <div class="p-4 rounded-2xl bg-white/5 border border-amber-400/20">
+                                <p class="text-xs font-mono text-amber-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-graduation-cap"></i> Academic Excellence
+                                </p>
+                                <p class="text-xs text-slate-400 mt-1">GPA 5.00 in SSC 2026 and steady study discipline at RCPSC.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-teal-400/20">
+                                <p class="text-xs font-mono text-teal-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-person-running"></i> Outdoor Athletics
+                                </p>
+                                <p class="text-xs text-slate-400 mt-1">Stamina, outdoor energy, and resilience carried onto the field.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-indigo-400/20">
+                                <p class="text-xs font-mono text-indigo-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-tv"></i> Anime &amp; Storytelling
+                                </p>
+                                <p class="text-xs text-slate-400 mt-1">Creative imagination, character arcs, and expressive visual art.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-sky-400/20">
+                                <p class="text-xs font-mono text-sky-300 font-semibold flex items-center gap-2">
+                                    <i class="fa-solid fa-handshake-angle"></i> Warm &amp; Adaptable Spirit
+                                </p>
+                                <p class="text-xs text-slate-400 mt-1">Approachable demeanor that connects easily across new environments.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: 4 Interactive Stat Cards -->
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        
+                        <!-- Stat Card 1: 5.00 SSC GPA -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-400/15 text-amber-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-award"></i>
+                                </div>
+                                <span class="text-xs font-mono text-amber-300 bg-amber-400/10 px-2.5 py-1 rounded-lg">SSC 2026</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-3xl sm:text-4xl font-extrabold text-amber-300 counter" data-target="5.00" data-decimals="2">0.00</div>
+                                <p class="text-sm text-slate-400 mt-1">SSC GPA</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 2: 19 Age -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-teal-400/15 text-teal-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <span class="text-xs font-mono text-teal-300 bg-teal-400/10 px-2.5 py-1 rounded-lg">Energetic</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-3xl sm:text-4xl font-extrabold text-white counter" data-target="19" data-decimals="0">0</div>
+                                <p class="text-sm text-slate-400 mt-1">Age</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 3: RCPSC Student -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-sky-400/15 text-sky-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+                                <span class="text-xs font-mono text-sky-300 bg-sky-400/10 px-2.5 py-1 rounded-lg">Rajshahi</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-2xl sm:text-3xl font-extrabold text-white">RCPSC</div>
+                                <p class="text-sm text-slate-400 mt-1">RCPSC Student</p>
+                            </div>
+                        </div>
+
+                        <!-- Stat Card 4: 100% Adaptable & Active -->
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 flex flex-col justify-between cursor-pointer group" onclick="highlightStat(this)">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl bg-indigo-400/15 text-indigo-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-compass"></i>
+                                </div>
+                                <span class="text-xs font-mono text-indigo-300 bg-indigo-400/10 px-2.5 py-1 rounded-lg">Holistic</span>
+                            </div>
+                            <div class="mt-6">
+                                <div class="font-display text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="100" data-decimals="0">0</span>%</div>
+                                <p class="text-sm text-slate-400 mt-1">Adaptable &amp; Active</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. SKILLS & STRENGTHS (INTERACTIVE CATEGORY TABS + PROGRESS BARS)  -->
+        <!-- ===================================================================== -->
+        <section id="strengths" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-sky-400 bg-sky-500/10 border border-sky-500/25 px-3.5 py-1.5 rounded-full">
+                        02. Skills &amp; Strengths
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Analytical Focus &amp; <span class="text-gradient">Personal Strengths</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 text-base sm:text-lg">
+                        Switch between <strong class="text-slate-200">Academics &amp; Mind</strong> and <strong class="text-slate-200">Athletics &amp; Lifestyle</strong> to explore how I structure my growth.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal" role="tablist" aria-label="Skills and Strengths Category Tabs">
+                    <button type="button" data-strength-tab="all" class="strength-tab active px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 text-obsidian shadow-lg shadow-teal-500/20 transition-all">
+                        Both Pillars
+                    </button>
+                    <button type="button" data-strength-tab="academics-mind" class="strength-tab px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-slate-300 hover:text-white hover:border-teal-400/40 transition-all">
+                        Academics &amp; Mind
+                    </button>
+                    <button type="button" data-strength-tab="athletics-lifestyle" class="strength-tab px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-slate-300 hover:text-white hover:border-amber-400/40 transition-all">
+                        Athletics &amp; Lifestyle
+                    </button>
+                </div>
+
+                <!-- Two Categorized Progress Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+                    
+                    <!-- Card 1: Academics & Mind -->
+                    <div id="panel-academics-mind" class="strength-panel glass-card glass-card-hover rounded-3xl p-7 sm:p-9 space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400/25 to-sky-400/10 border border-teal-400/35 flex items-center justify-center text-teal-300 text-2xl shrink-0">
+                                <i class="fa-solid fa-atom"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-teal-400">Academics &amp; Mind</span>
+                                <h3 class="font-display text-2xl font-bold text-white">Science &amp; Analytical Focus</h3>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Building on my 2026 SSC GPA 5.00 milestone, I focus on structured scientific reasoning, quantitative problem solving, and digital literacy at RCPSC.
+                        </p>
+
+                        <!-- Progress Bars -->
+                        <div class="space-y-5 pt-2">
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-bolt-lightning text-teal-400 text-xs"></i> Physics &amp; Mechanics
+                                    </span>
+                                    <span class="font-mono text-xs text-teal-300">94%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-teal-400 to-sky-400 transition-all duration-1000" style="width: 94%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-square-root-variable text-sky-400 text-xs"></i> Higher Mathematics
+                                    </span>
+                                    <span class="font-mono text-xs text-sky-300">95%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-sky-400 to-teal-300 transition-all duration-1000" style="width: 95%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-flask-vial text-amber-400 text-xs"></i> Chemistry &amp; Lab Analysis
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-300">91%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 transition-all duration-1000" style="width: 91%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-code text-indigo-400 text-xs"></i> ICT &amp; Digital Logic
+                                    </span>
+                                    <span class="font-mono text-xs text-indigo-300">90%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-sky-400 to-indigo-400 transition-all duration-1000" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Athletics & Lifestyle -->
+                    <div id="panel-athletics-lifestyle" class="strength-panel glass-card glass-card-hover rounded-3xl p-7 sm:p-9 space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400/25 to-indigo-400/15 border border-amber-400/35 flex items-center justify-center text-amber-300 text-2xl shrink-0">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-mono uppercase tracking-wider text-amber-300">Athletics &amp; Lifestyle</span>
+                                <h3 class="font-display text-2xl font-bold text-white">Endurance, Warmth &amp; Anime</h3>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Guided by an approachable attitude, physical stamina from outdoor athletics, and imaginative inspiration drawn from anime storytelling.
+                        </p>
+
+                        <!-- Progress Bars + Highlight Traits -->
+                        <div class="space-y-5 pt-2">
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-person-running text-amber-400 text-xs"></i> Outdoor Athletics &amp; Stamina
+                                    </span>
+                                    <span class="font-mono text-xs text-amber-300">94%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-amber-400 to-sky-400 transition-all duration-1000" style="width: 94%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-handshake-angle text-teal-400 text-xs"></i> Warmth &amp; Adaptability
+                                    </span>
+                                    <span class="font-mono text-xs text-teal-300">97%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-teal-400 to-amber-300 transition-all duration-1000" style="width: 97%;"></div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-medium mb-2">
+                                    <span class="text-slate-200 flex items-center gap-2">
+                                        <i class="fa-solid fa-tv text-indigo-400 text-xs"></i> Anime Appreciation &amp; Storytelling
+                                    </span>
+                                    <span class="font-mono text-xs text-indigo-300">93%</span>
+                                </div>
+                                <div class="w-full h-2.5 rounded-full bg-white/5 overflow-hidden border border-white/5">
+                                    <div class="h-full rounded-full bg-gradient-to-r from-indigo-400 via-sky-400 to-teal-300 transition-all duration-1000" style="width: 93%;"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Trait Chips -->
+                        <div class="pt-3 border-t border-white/10 grid grid-cols-3 gap-3 text-center">
+                            <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="text-xs font-mono text-teal-300 font-semibold">Approachable</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Friendly &amp; open</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="text-xs font-mono text-amber-300 font-semibold">Resilient</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Outdoor grit</p>
+                            </div>
+                            <div class="p-3 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="text-xs font-mono text-indigo-300 font-semibold">Imaginative</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Anime &amp; lore fan</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 4. INTERACTIVE PASSIONS & HIGHLIGHTS SHOWCASE (FILTERABLE + MODAL)    -->
+        <!-- ===================================================================== -->
+        <section id="passions" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-amber-300 bg-amber-400/10 border border-amber-400/25 px-3.5 py-1.5 rounded-full">
+                        03. Highlights &amp; Passions
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Milestones, Athletics &amp; <span class="text-gradient">Anime &amp; Media</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 text-base sm:text-lg">
+                        Filter across Academics, Athletics, and Anime &amp; Media, and click any card to view a detailed breakdown.
+                    </p>
+                </div>
+
+                <!-- Interactive Category Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-3 mb-12 reveal" role="tablist" aria-label="Highlights and Passions Category Filters">
+                    <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 text-obsidian shadow-lg shadow-teal-500/20 transition-all">
+                        All
+                    </button>
+                    <button type="button" data-filter="academics" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-slate-300 hover:text-white hover:border-amber-400/40 transition-all">
+                        Academics
+                    </button>
+                    <button type="button" data-filter="athletics" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-slate-300 hover:text-white hover:border-teal-400/40 transition-all">
+                        Athletics
+                    </button>
+                    <button type="button" data-filter="anime" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold glass-card text-slate-300 hover:text-white hover:border-indigo-400/40 transition-all">
+                        Anime &amp; Media
+                    </button>
+                </div>
+
+                <!-- Highlights Grid (Populated dynamically via JS) -->
+                <div id="highlights-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 reveal">
+                    <!-- Cards injected via JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 5. JOURNEY TIMELINE                                                   -->
+        <!-- ===================================================================== -->
+        <section id="journey" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-5xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-indigo-300 bg-indigo-500/10 border border-indigo-500/25 px-3.5 py-1.5 rounded-full">
+                        04. Journey &amp; Timeline
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        My Academic &amp; <span class="text-gradient">Personal Journey</span>
+                    </h2>
+                </div>
+
+                <!-- Vertical Timeline (4 Milestones) -->
+                <div class="relative border-l-2 border-slate-800 ml-4 sm:ml-6 space-y-10 reveal">
+                    
+                    <!-- Milestone 1: 2026 SSC GPA 5.00 Achievement -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-obsidian border-4 border-amber-400 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(251,191,36,0.75)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7 border-amber-400/20">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-amber-300 uppercase tracking-wider">Milestone 01 • Academic Achievement</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">2026 SSC GPA 5.00 Achievement</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-amber-400/15 border border-amber-400/30 text-xs font-mono font-semibold text-amber-300">
+                                    SSC 2026 • GPA 5.00
+                                </span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Earned a GPA 5.00 in the 2026 SSC exams through steady daily preparation, analytical clarity, and calm focus.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2: Joining Rajshahi Cantonment Public School and College -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-obsidian border-4 border-teal-400 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(45,212,191,0.75)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7 border-teal-400/20">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-teal-300 uppercase tracking-wider">Milestone 02 • Higher Secondary Chapter</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Joining Rajshahi Cantonment Public School and College</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-teal-400/15 border border-teal-400/30 text-xs font-mono font-semibold text-teal-300">
+                                    RCPSC • Rajshahi
+                                </span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Advancing my studies at Rajshahi Cantonment Public School and College at age nineteen, building strong friendships and academic discipline in a supportive campus environment.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3: Outdoor Sports & Endurance Discipline -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-obsidian border-4 border-sky-400 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(56,189,248,0.7)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-sky-300 uppercase tracking-wider">Milestone 03 • Physical &amp; Mental Grit</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Outdoor Sports &amp; Endurance Discipline</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-sky-400/15 border border-sky-400/30 text-xs font-mono text-sky-300">
+                                    Outdoor Athletics
+                                </span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Staying active through outdoor sports and endurance routines that sharpen stamina, adaptability, and consistent energy between study blocks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4: Anime Appreciation & Creative Inspiration -->
+                    <div class="relative pl-8 sm:pl-12 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-obsidian border-4 border-indigo-400 group-hover:scale-125 transition-transform shadow-[0_0_16px_rgba(129,140,248,0.75)]"></span>
+                        <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-7">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2.5">
+                                <div>
+                                    <span class="text-xs font-mono text-indigo-300 uppercase tracking-wider">Milestone 04 • Imagination &amp; Balance</span>
+                                    <h3 class="font-display text-xl font-bold text-white mt-0.5">Anime Appreciation &amp; Creative Inspiration</h3>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-indigo-400/15 border border-indigo-400/30 text-xs font-mono text-indigo-300">
+                                    Anime &amp; Media
+                                </span>
+                            </div>
+                            <p class="text-slate-400 text-sm leading-relaxed">
+                                Finding creative inspiration, perseverance themes, and relaxing balance through watching anime and exploring compelling stories.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 6. INTERACTIVE CONTACT & CONNECT SECTION                              -->
+        <!-- ===================================================================== -->
+        <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="text-xs font-mono uppercase tracking-widest text-teal-400 bg-teal-500/10 border border-teal-500/25 px-3.5 py-1.5 rounded-full">
+                        05. Contact &amp; Connect
+                    </span>
+                    <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
+                        Say Hello &amp; <span class="text-gradient">Let's Connect</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 text-base sm:text-lg">
+                        I'm always happy to make new friends, chat about academics at RCPSC, share outdoor running tips, or recommend great anime!
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 reveal">
+                    
+                    <!-- Left Column: Location Card, One-Click Copy & Socials -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="glass-card rounded-3xl p-8 space-y-6 h-full flex flex-col justify-between">
+                            <div class="space-y-6">
+                                <div class="flex items-center justify-between gap-2 flex-wrap">
+                                    <h3 class="font-display text-2xl font-bold text-white">Connect With Me</h3>
+                                    <span class="px-3 py-1 rounded-full bg-teal-400/15 border border-teal-400/30 text-xs font-mono text-teal-300 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-location-dot text-sky-400"></i>
+                                        Rajshahi, Bangladesh
+                                    </span>
+                                </div>
+
+                                <p class="text-slate-400 text-sm leading-relaxed">
+                                    Whether you're a fellow student, an outdoor athletics enthusiast, or an anime fan, feel free to drop a note anytime.
+                                </p>
+
+                                <!-- Quick-Copy Email Card -->
+                                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3.5 overflow-hidden">
+                                        <div class="w-11 h-11 rounded-xl bg-teal-400/15 text-teal-300 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-envelope"></i>
+                                        </div>
+                                        <div class="truncate">
+                                            <p class="text-xs text-slate-400">Email Address</p>
+                                            <!-- CUSTOMIZE: Replace with Jawad's actual email address -->
+                                            <p id="email-address" class="text-sm font-semibold text-white truncate">jawad.waffy@example.com</p>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('email-address', 'copy-email-text')" aria-label="Copy Email Address" class="px-3.5 py-2 rounded-xl bg-teal-400/15 hover:bg-teal-400/25 text-teal-300 text-xs font-semibold transition-colors shrink-0 flex items-center gap-1.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span id="copy-email-text">Copy</span>
+                                    </button>
+                                </div>
+
+                                <!-- Quick-Copy Handle Card -->
+                                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between gap-3">
+                                    <div class="flex items-center gap-3.5 overflow-hidden">
+                                        <div class="w-11 h-11 rounded-xl bg-sky-400/15 text-sky-300 flex items-center justify-center shrink-0">
+                                            <i class="fa-solid fa-at"></i>
+                                        </div>
+                                        <div class="truncate">
+                                            <p class="text-xs text-slate-400">Social Handle</p>
+                                            <p id="social-handle" class="text-sm font-semibold text-white truncate">@jawadmahamudwaffy</p>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="copyText('social-handle', 'copy-handle-text')" aria-label="Copy Social Handle" class="px-3.5 py-2 rounded-xl bg-sky-400/15 hover:bg-sky-400/25 text-sky-300 text-xs font-semibold transition-colors shrink-0 flex items-center gap-1.5">
+                                        <i class="fa-regular fa-copy"></i>
+                                        <span id="copy-handle-text">Copy</span>
+                                    </button>
+                                </div>
+
+                                <!-- Location & Campus Card -->
+                                <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center gap-3.5">
+                                    <div class="w-11 h-11 rounded-xl bg-amber-400/15 text-amber-300 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-slate-400">Campus &amp; City</p>
+                                        <p class="text-sm font-semibold text-white">RCPSC • Rajshahi, Bangladesh</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Links -->
+                            <div class="pt-6 border-t border-white/10">
+                                <p class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-4">Find Me Online</p>
+                                <!-- CUSTOMIZE: Update href URLs below with Jawad's actual social profile links -->
+                                <div class="flex items-center gap-3">
+                                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-11 h-11 rounded-xl glass-card hover:border-teal-400/50 hover:text-teal-300 flex items-center justify-center text-slate-300 transition-all">
+                                        <i class="fa-brands fa-facebook-f text-lg"></i>
+                                    </a>
+                                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-11 h-11 rounded-xl glass-card hover:border-amber-400/50 hover:text-amber-300 flex items-center justify-center text-slate-300 transition-all">
+                                        <i class="fa-brands fa-instagram text-lg"></i>
+                                    </a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-11 h-11 rounded-xl glass-card hover:border-sky-400/50 hover:text-sky-300 flex items-center justify-center text-slate-300 transition-all">
+                                        <i class="fa-brands fa-linkedin-in text-lg"></i>
+                                    </a>
+                                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-11 h-11 rounded-xl glass-card hover:border-indigo-400/50 hover:text-indigo-300 flex items-center justify-center text-slate-300 transition-all">
+                                        <i class="fa-brands fa-github text-lg"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Message Form -->
+                    <div class="lg:col-span-7">
+                        <form id="contact-form" class="glass-card rounded-3xl p-8 sm:p-10 space-y-6" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <!-- Name Input -->
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Your Name *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Enter your name" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-400 focus:ring-1 focus:ring-teal-400 transition-colors">
+                                </div>
+                                <!-- Email Input -->
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Email Address *</label>
+                                    <input type="email" id="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-400 focus:ring-1 focus:ring-teal-400 transition-colors">
+                                </div>
+                            </div>
+
+                            <!-- Topic Select -->
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-slate-300 mb-2">Topic</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/10 text-white focus:outline-none focus:border-teal-400 focus:ring-1 focus:ring-teal-400 transition-colors">
+                                    <option value="Academics & RCPSC">Academics &amp; RCPSC Study</option>
+                                    <option value="Outdoor Athletics & Running">Outdoor Athletics &amp; Running</option>
+                                    <option value="Anime Recommendations & Chat">Anime Recommendations &amp; Chat</option>
+                                    <option value="Friendly Hello">Friendly Hello</option>
+                                </select>
+                            </div>
+
+                            <!-- Message Textarea -->
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-300 mb-2">Message *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Write a warm message for Jawad..." class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-teal-400 focus:ring-1 focus:ring-teal-400 transition-colors resize-none"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="pt-2">
+                                <button type="submit" id="submit-btn" class="w-full py-4 px-8 rounded-2xl font-semibold text-obsidian bg-gradient-to-r from-teal-400 via-sky-400 to-amber-300 hover:brightness-110 shadow-lg shadow-teal-500/20 transition-all duration-300 flex items-center justify-center gap-2.5">
+                                    <span>Send Message</span>
+                                    <i class="fa-solid fa-paper-plane text-sm"></i>
+                                </button>
+                            </div>
+
+                            <!-- Instant Toast Feedback Box -->
+                            <div id="form-feedback" class="hidden rounded-2xl p-4 text-sm font-medium flex items-center gap-3" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- FOOTER                                                                -->
+    <!-- ===================================================================== -->
+    <footer class="relative z-10 border-t border-white/10 bg-obsidian/90 backdrop-blur-lg py-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-teal-400 via-sky-400 to-amber-300 flex items-center justify-center text-obsidian font-display font-extrabold text-xs">
+                    JMW
+                </div>
+                <span class="text-sm text-slate-400">
+                    © <span id="current-year"></span> <strong class="text-white">Jawad Mahamud Waffy</strong> • SSC 2026 GPA 5.00 • Rajshahi, Bangladesh
+                </span>
+            </div>
+
+            <a href="#home" class="px-4 py-2 rounded-xl glass-card hover:border-teal-400/40 text-xs font-medium text-slate-300 hover:text-teal-300 transition-colors flex items-center gap-2">
+                <span>Back to Top</span>
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- PASSION & HIGHLIGHT DETAIL MODAL                                      -->
+    <!-- ===================================================================== -->
+    <div id="highlight-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-obsidian/85 backdrop-blur-md transition-opacity duration-300" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="glass-card border border-white/15 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative">
+            
+            <!-- Close Button -->
+            <button type="button" id="close-modal-btn" aria-label="Close Details Modal" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-obsidian/80 border border-white/15 text-slate-300 hover:text-white hover:border-teal-400 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Modal Banner Visual with Custom SVG Artwork -->
+            <div id="modal-banner" class="relative h-48 sm:h-56 w-full overflow-hidden flex items-end p-6 sm:p-8 border-b border-white/10">
+                <div id="modal-artwork" class="absolute inset-0 pointer-events-none"></div>
+                <span id="modal-category" class="relative z-10 px-3.5 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md"></span>
+            </div>
+
+            <!-- Modal Content -->
+            <div class="p-6 sm:p-8 space-y-6">
+                <div>
+                    <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold text-white"></h3>
+                    <p id="modal-description" class="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed"></p>
+                </div>
+
+                <!-- Key Takeaways List -->
+                <div class="bg-white/5 rounded-2xl p-5 border border-white/10">
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-teal-300 mb-3">Highlights &amp; Takeaways</h4>
+                    <ul id="modal-highlights" class="space-y-2.5 text-sm text-slate-300"></ul>
+                </div>
+
+                <!-- Tags -->
+                <div>
+                    <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-2.5">Related Themes</h4>
+                    <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT                                                -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * Passions & Highlights Showcase Data Array
+         * Categories: 'academics', 'athletics', 'anime'
+         */
+        const highlightsData = [
+            {
+                id: 1,
+                title: "SSC 2026 — GPA 5.00 Milestone",
+                category: "academics",
+                categoryLabel: "Academics",
+                accentColor: "amber",
+                shortDesc: "Celebrating top academic performance with a GPA 5.00 in the 2026 SSC exams and transitioning into Higher Secondary studies at RCPSC.",
+                fullDesc: "Earning a GPA 5.00 in the 2026 Secondary School Certificate (SSC) examinations represents years of consistent effort, curiosity, and structured preparation. Now at Rajshahi Cantonment Public School and College, I carry that momentum forward into Higher Secondary science studies.",
+                tags: ["SSC 2026", "GPA 5.00", "RCPSC", "Academic Excellence"],
+                takeaways: [
+                    "Achieved a perfect GPA 5.00 across core science and general subjects in 2026",
+                    "Built disciplined daily study routines and calm exam-day composure",
+                    "Seamless transition into Higher Secondary coursework at Rajshahi Cantonment Public School and College"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#451a03" />
+                                <stop offset="50%" stop-color="#0c141d" />
+                                <stop offset="100%" stop-color="#134e4a" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradAmber)" />
+                        <circle cx="480" cy="85" r="95" fill="#fbbf24" fill-opacity="0.12" />
+                        <circle cx="480" cy="85" r="58" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="2" fill="none" />
+                        <path d="M480 42 L491 66 L518 70 L499 88 L503 115 L480 102 L457 115 L461 88 L442 70 L469 66 Z" fill="#fbbf24" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2" />
+                        <text x="36" y="75" fill="#fbbf24" fill-opacity="0.22" font-family="Space Grotesk, monospace" font-weight="700" font-size="56">GPA 5.00</text>
+                        <path d="M0 185 Q150 155 300 185 T600 175" stroke="#2dd4bf" stroke-opacity="0.3" stroke-width="2" fill="none" />
+                    </svg>
+                `
+            },
+            {
+                id: 2,
+                title: "Outdoor Athletics & Endurance",
+                category: "athletics",
+                categoryLabel: "Athletics",
+                accentColor: "teal",
+                shortDesc: "Bringing stamina, discipline, and mental resilience from running and outdoor sports into everyday life.",
+                fullDesc: "Outdoor athletics is where I recharge my energy and test my limits. Whether running morning miles or participating in outdoor sports with friends, physical endurance builds the mental toughness that supports every academic challenge.",
+                tags: ["Outdoor Athletics", "Endurance Running", "Discipline", "Teamwork"],
+                takeaways: [
+                    "Regular outdoor running and cardiovascular conditioning routines",
+                    "Translating track stamina and goal pacing into long study sessions",
+                    "Team spirit, sportsmanship, and an active, energetic lifestyle"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#042f2e" />
+                                <stop offset="55%" stop-color="#0c141d" />
+                                <stop offset="100%" stop-color="#0c4a6e" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradTeal)" />
+                        <path d="M-20 170 C120 110, 260 190, 410 125 C490 90, 550 115, 620 85" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="3" fill="none" />
+                        <path d="M-20 190 C120 130, 260 210, 410 145 C490 110, 550 135, 620 105" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="2" fill="none" />
+                        <circle cx="495" cy="65" r="42" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="2" />
+                        <path d="M478 65 L492 52 L504 62 L516 46" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" fill="none" />
+                    </svg>
+                `
+            },
+            {
+                id: 3,
+                title: "Anime & Visual Storytelling",
+                category: "anime",
+                categoryLabel: "Anime & Culture",
+                accentColor: "indigo",
+                shortDesc: "Exploring inspiring narratives, character growth, world-building, and art direction in anime.",
+                fullDesc: "Watching anime is one of my favorite ways to unwind and spark creativity. From unforgettable character arcs about perseverance and friendship to breathtaking animation and soundtracks, anime offers rich storytelling that resonates deeply.",
+                tags: ["Anime", "Visual Storytelling", "Art Direction", "Creativity"],
+                takeaways: [
+                    "Appreciating themes of perseverance, camaraderie, and overcoming adversity",
+                    "Exploring diverse animation art styles, cinematography, and musical scores",
+                    "Connecting with fellow anime fans through thoughtful recommendations and discussions"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#1e1b4b" />
+                                <stop offset="55%" stop-color="#0c141d" />
+                                <stop offset="100%" stop-color="#075985" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradIndigo)" />
+                        <circle cx="470" cy="80" r="70" fill="#818cf8" fill-opacity="0.16" />
+                        <path d="M470 25 L478 68 L520 80 L478 92 L470 135 L462 92 L420 80 L462 68 Z" fill="#818cf8" fill-opacity="0.4" />
+                        <path d="M390 35 L394 52 L410 56 L394 60 L390 77 L386 60 L370 56 L386 52 Z" fill="#38bdf8" fill-opacity="0.45" />
+                        <circle cx="110" cy="55" r="3" fill="#fbbf24" fill-opacity="0.6" />
+                        <circle cx="240" cy="40" r="2.5" fill="#2dd4bf" fill-opacity="0.6" />
+                        <circle cx="320" cy="95" r="3" fill="#818cf8" fill-opacity="0.7" />
+                    </svg>
+                `
+            },
+            {
+                id: 4,
+                title: "RCPSC Science & ICT Journey",
+                category: "academics",
+                categoryLabel: "Academics",
+                accentColor: "sky",
+                shortDesc: "Applying structured logic and scientific curiosity from RCPSC classrooms into digital literacy and problem solving.",
+                fullDesc: "At Rajshahi Cantonment Public School and College, my focus on Physics, Higher Mathematics, Chemistry, and ICT bridges analytical problem solving with modern digital literacy.",
+                tags: ["RCPSC", "Physics & Math", "Chemistry", "ICT"],
+                takeaways: [
+                    "Building strong analytical foundations in Physics, Higher Mathematics, and Chemistry",
+                    "Developing digital literacy and logical thinking through ICT studies",
+                    "Collaborating warmly with peers and mentors at Rajshahi Cantonment Public School and College"
+                ],
+                svgArtwork: `
+                    <svg class="w-full h-full" viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="gradSky" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#082f49" />
+                                <stop offset="55%" stop-color="#0c141d" />
+                                <stop offset="100%" stop-color="#115e59" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="600" height="220" fill="url(#gradSky)" />
+                        <rect x="380" y="35" width="175" height="115" rx="14" fill="#060b10" fill-opacity="0.6" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="2" />
+                        <circle cx="400" cy="52" r="4" fill="#fbbf24" />
+                        <circle cx="414" cy="52" r="4" fill="#2dd4bf" />
+                        <circle cx="428" cy="52" r="4" fill="#38bdf8" />
+                        <rect x="398" y="72" width="90" height="8" rx="4" fill="#2dd4bf" fill-opacity="0.5" />
+                        <rect x="398" y="90" width="130" height="8" rx="4" fill="#38bdf8" fill-opacity="0.35" />
+                        <rect x="398" y="108" width="75" height="8" rx="4" fill="#818cf8" fill-opacity="0.45" />
+                    </svg>
+                `
+            }
+        ];
+
+        // =========================================================================
+        // 1. ANIMATED TYPING ROLE CYCLE
+        // =========================================================================
+        const roles = [
+            "RCPSC Student",
+            "GPA 5.00 Achiever",
+            "Outdoor Athletics Enthusiast",
+            "Anime Fan & Explorer"
+        ];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typingElement = document.getElementById("typing-text");
+
+        function typeRoleLoop() {
+            if (!typingElement) return;
+            const currentRole = roles[roleIndex];
+
+            if (isDeleting) {
+                typingElement.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingElement.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typingSpeed = isDeleting ? 35 : 65;
+
+            if (!isDeleting && charIndex === currentRole.length) {
+                typingSpeed = 2200;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typingSpeed = 350;
+            }
+
+            setTimeout(typeRoleLoop, typingSpeed);
+        }
+
+        // =========================================================================
+        // 2. MOBILE MENU TOGGLE
+        // =========================================================================
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const menuIcon = document.getElementById("menu-icon");
+        const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains("hidden");
+            if (isHidden) {
+                mobileMenu.classList.remove("hidden");
+                mobileMenuBtn.setAttribute("aria-expanded", "true");
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+            } else {
+                mobileMenu.classList.add("hidden");
+                mobileMenuBtn.setAttribute("aria-expanded", "false");
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+            }
+        }
+
+        mobileMenuBtn.addEventListener("click", toggleMobileMenu);
+        mobileNavLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                if (!mobileMenu.classList.contains("hidden")) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // =========================================================================
+        // 3. RENDER FILTERABLE PASSIONS & HIGHLIGHTS + MODAL DETAILS
+        // =========================================================================
+        const highlightsGrid = document.getElementById("highlights-grid");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const strengthTabs = document.querySelectorAll(".strength-tab");
+        const strengthPanels = document.querySelectorAll(".strength-panel");
+        const highlightModal = document.getElementById("highlight-modal");
+        const closeModalBtn = document.getElementById("close-modal-btn");
+
+        // Returns Tailwind accent classes for each highlight category
+        function getAccentStyles(accent) {
+            switch (accent) {
+                case "amber":
+                    return {
+                        badge: "bg-amber-400/15 text-amber-300 border-amber-400/35",
+                        iconBg: "bg-amber-400/15 text-amber-300 border-amber-400/25",
+                        link: "text-amber-300 group-hover:text-amber-200"
+                    };
+                case "indigo":
+                    return {
+                        badge: "bg-indigo-400/15 text-indigo-300 border-indigo-400/35",
+                        iconBg: "bg-indigo-400/15 text-indigo-300 border-indigo-400/25",
+                        link: "text-indigo-300 group-hover:text-indigo-200"
+                    };
+                case "sky":
+                    return {
+                        badge: "bg-sky-400/15 text-sky-300 border-sky-400/35",
+                        iconBg: "bg-sky-400/15 text-sky-300 border-sky-400/25",
+                        link: "text-sky-300 group-hover:text-sky-200"
+                    };
+                case "teal":
+                default:
+                    return {
+                        badge: "bg-teal-400/15 text-teal-300 border-teal-400/35",
+                        iconBg: "bg-teal-400/15 text-teal-300 border-teal-400/25",
+                        link: "text-teal-300 group-hover:text-teal-200"
+                    };
+            }
+        }
+
+        // Renders highlight cards filtered by category ('all', 'academics', 'athletics', 'anime')
+        function renderHighlights(filter = "all") {
+            if (!highlightsGrid) return;
+
+            const filteredItems = filter === "all"
+                ? highlightsData
+                : highlightsData.filter(item => item.category === filter);
+
+            highlightsGrid.innerHTML = "";
+
+            filteredItems.forEach(item => {
+                const styles = getAccentStyles(item.accentColor);
+                const card = document.createElement("article");
+                card.className = "glass-card glass-card-hover rounded-3xl overflow-hidden flex flex-col justify-between cursor-pointer group";
+                card.setAttribute("role", "button");
+                card.setAttribute("tabindex", "0");
+                card.setAttribute("aria-label", `View details for ${item.title}`);
+
+                const tagsHtml = item.tags.map(tag =>
+                    `<span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">${tag}</span>`
+                ).join("");
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-44 w-full overflow-hidden border-b border-white/10">
+                            <div class="w-full h-full transition-transform duration-500 group-hover:scale-105">
+                                ${item.svgArtwork}
+                            </div>
+                            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md ${styles.badge}">
+                                ${item.categoryLabel}
+                            </span>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-3">
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-white group-hover:text-teal-300 transition-colors">
+                                ${item.title}
+                            </h3>
+                            <p class="text-sm text-slate-400 leading-relaxed">
+                                ${item.shortDesc}
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 sm:px-7 pb-6 sm:pb-7 pt-2 space-y-4">
+                        <div class="flex flex-wrap gap-2">
+                            ${tagsHtml}
+                        </div>
+                        <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono font-semibold ${styles.link}">
+                            <span>Read Full Highlight</span>
+                            <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1"></i>
+                        </div>
+                    </div>
+                `;
+
+                card.addEventListener("click", () => openHighlightModal(item));
+                card.addEventListener("keydown", (e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        openHighlightModal(item);
+                    }
+                });
+
+                highlightsGrid.appendChild(card);
+            });
+        }
+
+        // Bind category filter buttons
+        filterButtons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove("active", "bg-gradient-to-r", "from-teal-400", "via-sky-400", "to-amber-300", "text-obsidian", "shadow-lg", "shadow-teal-500/20");
+                    b.classList.add("glass-card", "text-slate-300");
+                });
+
+                btn.classList.remove("glass-card", "text-slate-300");
+                btn.classList.add("active", "bg-gradient-to-r", "from-teal-400", "via-sky-400", "to-amber-300", "text-obsidian", "shadow-lg", "shadow-teal-500/20");
+
+                const selectedFilter = btn.getAttribute("data-filter") || "all";
+                renderHighlights(selectedFilter);
+            });
+        });
+
+        // Interactive Category Tabs for Skills & Strengths
+        strengthTabs.forEach(tab => {
+            tab.addEventListener("click", () => {
+                strengthTabs.forEach(t => {
+                    t.classList.remove("active", "bg-gradient-to-r", "from-teal-400", "via-sky-400", "to-amber-300", "text-obsidian", "shadow-lg", "shadow-teal-500/20");
+                    t.classList.add("glass-card", "text-slate-300");
+                });
+
+                tab.classList.remove("glass-card", "text-slate-300");
+                tab.classList.add("active", "bg-gradient-to-r", "from-teal-400", "via-sky-400", "to-amber-300", "text-obsidian", "shadow-lg", "shadow-teal-500/20");
+
+                const selectedTab = tab.getAttribute("data-strength-tab");
+                strengthPanels.forEach(panel => {
+                    if (selectedTab === "all") {
+                        panel.classList.remove("hidden");
+                        panel.parentElement.classList.remove("lg:grid-cols-1", "max-w-3xl", "mx-auto");
+                        panel.parentElement.classList.add("lg:grid-cols-2");
+                    } else if (panel.id === `panel-${selectedTab}`) {
+                        panel.classList.remove("hidden");
+                        panel.parentElement.classList.remove("lg:grid-cols-2");
+                        panel.parentElement.classList.add("lg:grid-cols-1", "max-w-3xl", "mx-auto");
+                    } else {
+                        panel.classList.add("hidden");
+                    }
+                });
+            });
+        });
+
+        // Open Modal
+        function openHighlightModal(item) {
+            const styles = getAccentStyles(item.accentColor);
+            const categoryEl = document.getElementById("modal-category");
+            categoryEl.className = `relative z-10 px-3.5 py-1 rounded-full text-xs font-mono font-semibold border backdrop-blur-md ${styles.badge}`;
+            categoryEl.textContent = item.categoryLabel;
+
+            document.getElementById("modal-artwork").innerHTML = item.svgArtwork;
+            document.getElementById("modal-title").textContent = item.title;
+            document.getElementById("modal-description").textContent = item.fullDesc;
+
+            const takeawaysList = document.getElementById("modal-highlights");
+            takeawaysList.innerHTML = item.takeaways.map(point =>
+                `<li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-teal-400 mt-1 text-xs"></i><span>${point}</span></li>`
+            ).join("");
+
+            const tagsContainer = document.getElementById("modal-tags");
+            tagsContainer.innerHTML = item.tags.map(tag =>
+                `<span class="px-3 py-1 rounded-lg bg-teal-400/15 border border-teal-400/30 text-xs font-mono text-teal-300">${tag}</span>`
+            ).join("");
+
+            highlightModal.classList.remove("hidden");
+            highlightModal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        }
+
+        // Close Modal
+        function closeHighlightModal() {
+            highlightModal.classList.add("hidden");
+            highlightModal.classList.remove("flex");
+            document.body.style.overflow = "";
+        }
+
+        closeModalBtn.addEventListener("click", closeHighlightModal);
+        highlightModal.addEventListener("click", (e) => {
+            if (e.target === highlightModal) closeHighlightModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && !highlightModal.classList.contains("hidden")) {
+                closeHighlightModal();
+            }
+        });
+
+        // =========================================================================
+        // 4. SCROLL-REVEAL & ANIMATED STAT COUNTERS (SUPPORTS DECIMALS LIKE 5.00)
+        // =========================================================================
+        const revealElements = document.querySelectorAll(".reveal");
+        let countersStarted = false;
+
+        function animateCounters() {
+            const counters = document.querySelectorAll(".counter");
+            counters.forEach(counter => {
+                const target = parseFloat(counter.getAttribute("data-target"));
+                const decimals = parseInt(counter.getAttribute("data-decimals") || "0", 10);
+                const duration = 1400;
+                const stepTime = 20;
+                const steps = duration / stepTime;
+                const increment = target / steps;
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = target.toFixed(decimals);
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = current.toFixed(decimals);
+                    }
+                }, stepTime);
+            });
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                    if (entry.target.closest("#about") && !countersStarted) {
+                        countersStarted = true;
+                        animateCounters();
+                    }
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(el => observer.observe(el));
+
+        function highlightStat(card) {
+            card.classList.add("ring-2", "ring-teal-400");
+            setTimeout(() => {
+                card.classList.remove("ring-2", "ring-teal-400");
+            }, 600);
+        }
+
+        // =========================================================================
+        // 5. ONE-CLICK COPY & INTERACTIVE CONTACT FORM
+        // =========================================================================
+        function copyText(elementId, btnTextId) {
+            const textToCopy = document.getElementById(elementId).textContent;
+            const btnText = document.getElementById(btnTextId);
+
+            const tempInput = document.createElement("textarea");
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand("copy");
+                btnText.textContent = "Copied!";
+                setTimeout(() => {
+                    btnText.textContent = "Copy";
+                }, 2200);
+            } catch (err) {
+                btnText.textContent = "Failed";
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        const contactForm = document.getElementById("contact-form");
+        const formFeedback = document.getElementById("form-feedback");
+        const submitBtn = document.getElementById("submit-btn");
+
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !message) {
+                showFormMessage("Please fill out your name, email, and message before sending.", "error");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fa-solid fa-circle-notch fa-spin"></i> <span>Sending Message...</span>`;
+
+            setTimeout(() => {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span>Send Message</span> <i class="fa-solid fa-paper-plane text-sm"></i>`;
+                contactForm.reset();
+                showFormMessage(`Thank you, ${name}! Your message for Jawad has been sent. He'll reply to ${email} soon.`, "success");
+            }, 900);
+        });
+
+        function showFormMessage(text, type) {
+            formFeedback.classList.remove("hidden", "bg-teal-500/15", "border-teal-500/30", "text-teal-300", "bg-rose-500/15", "border-rose-500/30", "text-rose-300");
+
+            if (type === "success") {
+                formFeedback.classList.add("bg-teal-500/15", "border", "border-teal-500/30", "text-teal-300");
+                formFeedback.innerHTML = `<i class="fa-solid fa-circle-check text-lg"></i><span>${text}</span>`;
+            } else {
+                formFeedback.classList.add("bg-rose-500/15", "border", "border-rose-500/30", "text-rose-300");
+                formFeedback.innerHTML = `<i class="fa-solid fa-circle-exclamation text-lg"></i><span>${text}</span>`;
+            }
+        }
+
+        // =========================================================================
+        // 6. INITIALIZATION ON LOAD
+        // =========================================================================
+        // 6. INTERACTIVE LOCAL PHOTO PREVIEWER & INITIALIZATION ON LOAD
+        // =========================================================================
+        const changePhotoBtn = document.getElementById("change-photo-btn");
+        const photoUploadInput = document.getElementById("photo-upload-input");
+        const heroPortraitImg = document.getElementById("hero-portrait-img");
+        const portraitFallback = document.getElementById("portrait-fallback");
+
+        if (changePhotoBtn && photoUploadInput && heroPortraitImg) {
+            changePhotoBtn.addEventListener("click", () => {
+                photoUploadInput.click();
+            });
+
+            photoUploadInput.addEventListener("change", (e) => {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    heroPortraitImg.src = event.target.result;
+                    heroPortraitImg.style.display = "block";
+                    if (portraitFallback) {
+                        portraitFallback.classList.add("hidden");
+                        portraitFallback.classList.remove("flex");
+                    }
+                    // Also sync navbar avatar thumbnail if present
+                    const navThumb = document.getElementById("navbar-profile-img") || document.querySelector("header img");
+                    if (navThumb) {
+                        navThumb.src = event.target.result;
+                        navThumb.style.display = "block";
+                        if (navThumb.nextElementSibling) {
+                            navThumb.nextElementSibling.classList.add("hidden");
+                            navThumb.nextElementSibling.classList.remove("flex");
+                        }
+                    }
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        // Active navigation link highlighting on scroll
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        window.addEventListener("scroll", () => {
+            let currentId = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 140;
+                if (window.scrollY >= sectionTop) {
+                    currentId = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove("text-teal-300", "bg-white/10");
+                if (link.getAttribute("href") === `#${currentId}`) {
+                    link.classList.add("text-teal-300", "bg-white/10");
+                }
+            });
+        });
+
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("current-year").textContent = new Date().getFullYear();
+            typeRoleLoop();
+            renderHighlights("all");
+        });
+    </script>
+</body>
+</html>
